@@ -1,0 +1,21 @@
+{
+  "name": "PlayMovie · Nguồn C",
+  "version": "1.0.0",
+  "author": "PlayMovie",
+  "scrapers": [
+    {
+      "id": "playmovie.nguonc",
+      "name": "Nguồn C",
+      "version": "1.0.0",
+      "filename": "nguonc.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "vi"
+      ],
+      "enabled": true
+    }
+  ]
+}
