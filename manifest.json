@@ -1,12 +1,13 @@
 {
+  "id": "vn.playmovie.nguonc.repository",
   "name": "PlayMovie · Nguồn C",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "PlayMovie",
   "scrapers": [
     {
       "id": "playmovie.nguonc",
       "name": "Nguồn C",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "filename": "nguonc.js",
       "supportedTypes": [
         "movie",
